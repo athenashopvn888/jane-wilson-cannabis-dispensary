@@ -8,5 +8,5 @@ export type TvHiringConfig = {
   displayUrl: string;
 };
 
-// Jane Wilson has no approved hiring message in the current site data.
+// Amesbury has no approved hiring message in the current site data.
 export const tvHiring: TvHiringConfig | null = null;

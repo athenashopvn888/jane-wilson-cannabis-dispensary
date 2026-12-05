@@ -2,7 +2,7 @@ import CreativePhoto from "./CreativePhoto";
 
 export default function BannerCreative() {
   return (
-    <section className="bannerSlots" aria-label="Jane Wilson store and product gallery">
+    <section className="bannerSlots" aria-label="Amesbury store and product gallery">
       <CreativePhoto
         src="/creative/banner-hero.webp"
         alt="Cannabis flower jars on a modern green and purple retail counter"

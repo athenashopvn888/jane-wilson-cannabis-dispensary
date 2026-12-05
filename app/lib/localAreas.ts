@@ -15,22 +15,23 @@ export type LocalArea = {
 
 const phone = STORE.phone;
 const hours = STORE.hoursLabel;
+const address = STORE.address;
 
 export const LOCAL_AREAS: LocalArea[] = [
   {
     slug: "downsview",
     path: "/downsview",
     title: "Downsview",
-    h1: "Jane Wilson Cannabis for Downsview",
-    description: "Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12 is the Jane and Wilson counter for the Downsview corridor in North York. Adults 19+.",
-    kicker: "Downsview · Jane and Wilson",
-    lead: "People who know this part of North York as Downsview use the same counter: Unit 12 at 2111 Jane Street, by Wilson Avenue.",
+    h1: "Amesbury Cannabis for Downsview",
+    description: `${STORE.name} at ${address} serves the Downsview corridor in North York. Adults 19+.`,
+    kicker: "Downsview · North York",
+    lead: `People who know this part of North York as Downsview use the same counter: ${STORE.street} in Amesbury.`,
     sections: [
       {
         heading: "Where the counter is",
         paragraphs: [
-          `${STORE.name} is at ${STORE.address}. The shop is a short trip from the rest of Downsview, on Jane Street at Wilson Avenue.`,
-          `A TTC stop at Jane and Wilson is about 200 metres from Unit 12. The 35 Jane and 935 Jane Express serve that stop. Hours are ${hours}.`
+          `${STORE.name} is at ${address}. The shop is on Lawrence Avenue West, a short trip from Downsview.`,
+          `The 52 Lawrence West bus runs along Lawrence Avenue West. Check the TTC trip planner before you leave. Hours are ${hours}.`
         ]
       },
       {
@@ -42,8 +43,8 @@ export const LOCAL_AREAS: LocalArea[] = [
       }
     ],
     faqs: [
-      { q: "Is the shop in the Downsview corridor?", a: `Yes. ${STORE.name} is at ${STORE.address}, on Jane Street by Wilson Avenue.` },
-      { q: "How do I get there from Downsview?", a: "Use the Jane Street buses to the Wilson Avenue stop. That stop is about 200 metres from Unit 12." },
+      { q: "Is the shop in the Downsview corridor?", a: `${STORE.name} is at ${address}, on Lawrence Avenue West in Amesbury, a trip from Downsview.` },
+      { q: "How do I get there from Downsview?", a: "Head to Lawrence Avenue West. The 52 Lawrence West bus serves the street. Check the TTC trip planner for the stop nearest the shop." },
       { q: "What are the hours?", a: `The counter is open ${hours}.` }
     ]
   },
@@ -51,29 +52,29 @@ export const LOCAL_AREAS: LocalArea[] = [
     slug: "jane-and-wilson",
     path: "/jane-and-wilson",
     title: "Jane and Wilson",
-    h1: "The cannabis shop at Jane and Wilson",
-    description: "Jane Wilson Cannabis Dispensary is the Unit 12 shop at 2111 Jane St, at Jane Street and Wilson Avenue in North York. Adults 19+.",
+    h1: "Amesbury Cannabis Dispensary near Jane and Wilson",
+    description: `${STORE.name} is at ${address}, south of the Jane and Wilson intersection in North York. Adults 19+.`,
     kicker: "Jane Street · Wilson Avenue",
-    lead: "The shop takes its corner from the intersection. Unit 12 is at 2111 Jane Street, at Jane and Wilson in North York.",
+    lead: `The shop is no longer on the Jane and Wilson corner. ${STORE.name} is at ${STORE.street} in Amesbury.`,
     sections: [
       {
-        heading: "The corner",
+        heading: "The corner, and the shop",
         paragraphs: [
-          "Jane Street runs north and south. Wilson Avenue crosses it here. North York Sheridan Mall and the rest of the retail strip sit on this same corner.",
-          `The 35 Jane and 935 Jane Express stop at Wilson Avenue, about 200 metres from the door. If you drive, check the posted signs. There is no dedicated lot.`
+          "Jane Street runs north and south. Wilson Avenue crosses it north of the shop. The counter itself is on Lawrence Avenue West.",
+          `The 52 Lawrence West bus serves Lawrence Avenue West. If you drive, check the posted signs. There is no dedicated lot. Hours are ${hours}.`
         ]
       },
       {
         heading: "At the counter",
         paragraphs: [
-          `Hours are ${hours}. Flower is grouped into five tiers, and the other menu sections are pre-rolls, THC vapes, edibles, concentrates, and accessories.`,
+          `Flower is grouped into five tiers, and the other menu sections are pre-rolls, THC vapes, edibles, concentrates, and accessories.`,
           `Call ${phone} before you travel if you need one product confirmed. Adults 19+ with photo ID.`
         ]
       }
     ],
     faqs: [
-      { q: "What is the address at Jane and Wilson?", a: `${STORE.name}, ${STORE.address}.` },
-      { q: "Which bus stops here?", a: "The 35 Jane and 935 Jane Express stop at Wilson Avenue, about 200 metres from Unit 12." },
+      { q: "What is the address near Jane and Wilson?", a: `${STORE.name}, ${address}.` },
+      { q: "Which bus stops here?", a: "The 52 Lawrence West bus runs along Lawrence Avenue West. Check the TTC trip planner before you leave." },
       { q: "What should I bring?", a: "Government photo ID. You must be 19+, and anyone who looks under 25 is asked for ID." }
     ]
   },
@@ -81,16 +82,16 @@ export const LOCAL_AREAS: LocalArea[] = [
     slug: "oakdale",
     path: "/oakdale",
     title: "Oakdale",
-    h1: "Jane Wilson Cannabis from Oakdale",
-    description: "From Oakdale and the Wilson Avenue strip west of Jane, the counter is Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12. Adults 19+.",
+    h1: "Amesbury Cannabis from Oakdale",
+    description: `From Oakdale and the Wilson Avenue strip west of Jane, the counter is ${STORE.name} at ${address}. Adults 19+.`,
     kicker: "Oakdale · Wilson Avenue",
-    lead: "Oakdale and the Wilson Avenue strip west of Jane Street are part of the same Jane and Wilson area. The counter is still Unit 12 at 2111 Jane Street.",
+    lead: `Oakdale and the Wilson Avenue strip west of Jane Street are north of the shop. The counter is at ${STORE.street}.`,
     sections: [
       {
-        heading: "The walk or the bus to Jane",
+        heading: "From Oakdale to Lawrence",
         paragraphs: [
-          "Wilson Avenue west of Jane is the local retail strip toward Highway 400, including the area the city studies as Jane and Wilson. The shop is on Jane Street at that intersection, not inside the mall.",
-          `Come east to Jane Street, then use the Wilson Avenue stop on the 35 Jane. It is about 200 metres from Unit 12. Hours are ${hours}.`
+          "Wilson Avenue west of Jane is the local retail strip toward Highway 400. The shop is south of that strip, on Lawrence Avenue West in Amesbury.",
+          `Use the 52 Lawrence West bus, or drive to ${STORE.street}. Hours are ${hours}.`
         ]
       },
       {
@@ -102,8 +103,8 @@ export const LOCAL_AREAS: LocalArea[] = [
       }
     ],
     faqs: [
-      { q: "Is there a separate Oakdale shop?", a: `No. The counter for this area is ${STORE.name} at ${STORE.address}.` },
-      { q: "How far is the bus stop?", a: "The Jane and Wilson TTC stop is about 200 metres from Unit 12." },
+      { q: "Is there a separate Oakdale shop?", a: `No. The counter for this area is ${STORE.name} at ${address}.` },
+      { q: "Which bus serves the shop?", a: "The 52 Lawrence West bus runs along Lawrence Avenue West. Check the TTC trip planner for the closest stop." },
       { q: "When are you open?", a: `The counter is open ${hours}.` }
     ]
   },
@@ -111,16 +112,16 @@ export const LOCAL_AREAS: LocalArea[] = [
     slug: "black-creek",
     path: "/black-creek",
     title: "Black Creek",
-    h1: "Jane Wilson Cannabis by Black Creek",
-    description: "Black Creek runs through the Jane and Wilson area. Jane Wilson Cannabis Dispensary is at 2111 Jane St, Unit 12, North York. Adults 19+.",
-    kicker: "Black Creek · Jane and Wilson",
-    lead: "Black Creek crosses this part of North York around Jane and Wilson. The cannabis counter for the corner is Unit 12 at 2111 Jane Street.",
+    h1: "Amesbury Cannabis by Black Creek",
+    description: `Black Creek runs through this part of North York. ${STORE.name} is at ${address}. Adults 19+.`,
+    kicker: "Black Creek · North York",
+    lead: `Black Creek crosses North York west of the shop. The cannabis counter is at ${STORE.street} in Amesbury.`,
     sections: [
       {
-        heading: "The same Jane Street door",
+        heading: "The Lawrence Avenue West door",
         paragraphs: [
-          `${STORE.name} is in Ward 7, Humber River-Black Creek, at ${STORE.street}. It is the walk-in shop on Jane Street by Wilson Avenue.`,
-          `The 35 Jane stops at Wilson, about 200 metres away. Hours are ${hours}. Adults 19+ with photo ID.`
+          `${STORE.name} is at ${STORE.street}, on Lawrence Avenue West in Brookhaven-Amesbury.`,
+          `The 52 Lawrence West bus serves that street. Hours are ${hours}. Adults 19+ with photo ID.`
         ]
       },
       {
@@ -132,7 +133,7 @@ export const LOCAL_AREAS: LocalArea[] = [
       }
     ],
     faqs: [
-      { q: "Which shop is this for the Black Creek area?", a: `${STORE.name} at ${STORE.address}.` },
+      { q: "Which shop is this for the Black Creek area?", a: `${STORE.name} at ${address}.` },
       { q: "Do you deliver from here?", a: "Delivery orders, when they are open, leave from this same counter and use delivery prices. The walk-in menu is separate." },
       { q: "What are the hours?", a: `The counter is open ${hours}.` }
     ]
@@ -141,29 +142,29 @@ export const LOCAL_AREAS: LocalArea[] = [
     slug: "brookhaven-amesbury",
     path: "/brookhaven-amesbury",
     title: "Brookhaven-Amesbury",
-    h1: "From Brookhaven-Amesbury to Jane and Wilson",
-    description: "Brookhaven-Amesbury is south along Jane Street. Jane Wilson Cannabis Dispensary is north of there, at 2111 Jane St, Unit 12, by Wilson Avenue. Adults 19+.",
-    kicker: "Brookhaven-Amesbury · Jane Street",
-    lead: "Brookhaven-Amesbury sits south of Lawrence Avenue West, with Jane Street along its west side. The shop is farther north on that same street, at Wilson Avenue.",
+    h1: "Amesbury Cannabis Dispensary in Brookhaven-Amesbury",
+    description: `${STORE.name} is at ${address}, on Lawrence Avenue West in Brookhaven-Amesbury. Adults 19+.`,
+    kicker: "Brookhaven-Amesbury · Lawrence Ave West",
+    lead: "Brookhaven-Amesbury sits along Lawrence Avenue West. The shop is at 1575 Lawrence Ave West, in this neighbourhood.",
     sections: [
       {
-        heading: "Ride Jane Street north",
+        heading: "On Lawrence Avenue West",
         paragraphs: [
-          "The 35 Jane bus runs Jane Street from the Lawrence stretch up to Wilson Avenue. The Wilson stop is about 200 metres from Unit 12 at 2111 Jane Street.",
+          `The 52 Lawrence West bus runs along Lawrence Avenue West past ${STORE.street}. Check the TTC trip planner for the nearest stop.`,
           `The counter is open ${hours}. There is no dedicated parking lot, so read the signs if you drive.`
         ]
       },
       {
-        heading: "At Unit 12",
+        heading: "At the counter",
         paragraphs: [
-          `This is ${STORE.name}, the neighbourhood shop for Jane and Wilson. Flower tiers and the other menu sections are on this site.`,
+          `This is ${STORE.name}. Flower tiers and the other menu sections are on this site.`,
           `Call ${phone} when you need a product confirmed. Adults 19+. Bring photo ID.`
         ]
       }
     ],
     faqs: [
-      { q: "Is the shop inside Brookhaven-Amesbury?", a: `The shop is north of that neighbourhood, at Jane and Wilson: ${STORE.address}.` },
-      { q: "Which bus goes there?", a: "The 35 Jane runs north to the Wilson Avenue stop, about 200 metres from Unit 12." },
+      { q: "Is the shop inside Brookhaven-Amesbury?", a: `Yes. ${STORE.name} is at ${address}.` },
+      { q: "Which bus goes there?", a: "The 52 Lawrence West bus runs along Lawrence Avenue West. Check the TTC trip planner before you leave." },
       { q: "What are the hours?", a: `The counter is open ${hours}.` }
     ]
   },
@@ -171,16 +172,16 @@ export const LOCAL_AREAS: LocalArea[] = [
     slug: "yorkdale",
     path: "/yorkdale",
     title: "Yorkdale",
-    h1: "From Yorkdale to the Jane and Wilson shop",
-    description: "Yorkdale is east of Jane Wilson Cannabis Dispensary along Wilson Avenue. The shop is at 2111 Jane St, Unit 12, North York. Adults 19+.",
-    kicker: "Yorkdale · Wilson Avenue",
-    lead: "Yorkdale sits east of the shop along Wilson Avenue. The counter is not at the mall. It is Unit 12 at 2111 Jane Street, where Wilson meets Jane.",
+    h1: "From Yorkdale to Amesbury Cannabis Dispensary",
+    description: `Yorkdale is east of ${STORE.name}. The shop is at ${address}. Adults 19+.`,
+    kicker: "Yorkdale · North York",
+    lead: `Yorkdale sits east of the shop. The counter is not at the mall. It is ${STORE.street} in Amesbury.`,
     sections: [
       {
-        heading: "Along Wilson Avenue",
+        heading: "From the mall to Lawrence",
         paragraphs: [
-          "Stay on Wilson Avenue west from the Yorkdale and Allen Road area until you reach Jane Street. The shop is on Jane at that corner.",
-          `If you use the Jane Street bus, get off at Wilson Avenue. The stop is about 200 metres from the door. Hours are ${hours}.`
+          "Leave the Yorkdale and Allen Road area and head west to Lawrence Avenue West. The shop is at 1575 Lawrence Ave West, not at the mall.",
+          `The 52 Lawrence West bus serves Lawrence Avenue West. Hours are ${hours}.`
         ]
       },
       {
@@ -192,8 +193,8 @@ export const LOCAL_AREAS: LocalArea[] = [
       }
     ],
     faqs: [
-      { q: "Is Jane Wilson at Yorkdale?", a: `No. ${STORE.name} is at ${STORE.address}, west of Yorkdale at Jane and Wilson.` },
-      { q: "How do I reach the shop from the east?", a: "Follow Wilson Avenue west to Jane Street. The TTC stop at Jane and Wilson is about 200 metres from Unit 12." },
+      { q: "Is Amesbury at Yorkdale?", a: `No. ${STORE.name} is at ${address}, west of Yorkdale on Lawrence Avenue West.` },
+      { q: "How do I reach the shop from the east?", a: "Head west to Lawrence Avenue West. The shop is at 1575 Lawrence Ave West. The 52 Lawrence West bus serves that street." },
       { q: "What are the hours?", a: `The counter is open ${hours}.` }
     ]
   }

@@ -7,11 +7,11 @@ export const CIGARETTE_OFFER_VISIBLE_MS = 5_000;
 export const CIGARETTE_PROMOS = [
   {
     src: "/images/jane-wilson-home-cigarettes-2-packs.webp",
-    alt: "Mix and match, 2 packs for $5 or $25 a carton, at Jane Wilson Cannabis Dispensary",
+    alt: "Mix and match, 2 packs for $5 or $25 a carton, at Amesbury Cannabis Dispensary",
   },
   {
     src: "/images/jane-wilson-home-bb-marlboro-belmont.webp",
-    alt: "BB, Marlboro and Belmont cigarettes at Jane Wilson Cannabis Dispensary",
+    alt: "BB, Marlboro and Belmont cigarettes at Amesbury Cannabis Dispensary",
   },
 ] as const;
 

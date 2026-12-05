@@ -7,19 +7,19 @@ import { GOOGLE_BUSINESS_PROFILE_URL } from "./store";
 
 export const FULL_NAME_NAP = {
   "code": "JWC01",
-  "fullName": "Jane Wilson Cannabis Dispensary Weed Delivery",
-  "street": "2111 Jane St, Unit 12",
+  "fullName": "Amesbury Cannabis Dispensary",
+  "street": "1575 Lawrence Ave West",
   "city": "North York",
   "region": "ON",
-  "postal": "M3M 1A2",
+  "postal": "M6L 1C3",
   "phoneDisplay": "(437) 465-7700",
   "phoneTel": "tel:+14374657700",
   "hours": "Open daily 10 AM to 12 AM (midnight)",
   "mapsUrl": GOOGLE_BUSINESS_PROFILE_URL,
   "placeId": "",
-  "neighbourhood": "Jane and Wilson / Downsview",
-  "intersection": "Jane St & Wilson Ave",
-  "transit": "TTC 35 Jane and 935 Jane Express stop at Wilson Avenue",
+  "neighbourhood": "Amesbury / Brookhaven, North York",
+  "intersection": "Lawrence Ave West",
+  "transit": "TTC 52 Lawrence West along Lawrence Avenue West",
   "visitPath": "/visit"
 } as const;
 

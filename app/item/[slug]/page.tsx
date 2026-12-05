@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const section = categoryForItem(item);
   return {
     title: `${item.name} | ${section.title}`,
-    description: `${item.name} listed at Jane Wilson Cannabis Dispensary on Jane Street. Adults 19+.`,
+    description: `${item.name} listed at Amesbury Cannabis Dispensary on Jane Street. Adults 19+.`,
     alternates: { canonical: `/item/${findPublicItem(pool, slug) ? itemPublicSlug(item, pool) : item.slug}` }
   };
 }

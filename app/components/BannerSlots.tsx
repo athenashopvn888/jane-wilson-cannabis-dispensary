@@ -34,7 +34,7 @@ export default function BannerSlots({ page }: { page: BannerPage }) {
                 ) : (
                   <span className={styles.placeholder} style={{ aspectRatio: `${slot.w} / ${slot.h}` }} role="img" aria-label={slot.alt} data-placeholder="true">
                     <span className={styles.slotLabel}>BANNER SLOT: {slot.label} ({slot.w}x{slot.h})</span>
-                    <span className={styles.slotHint}>PLACEHOLDER: Jane Wilson art pending</span>
+                    <span className={styles.slotHint}>PLACEHOLDER: Amesbury art pending</span>
                   </span>
                 )}
                 <span className={styles.textBar}>{slot.textBar}</span>

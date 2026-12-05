@@ -8,8 +8,8 @@ import { HOURS_DAYS, STORE, storeSchema } from "../lib/store";
 import styles from "../jwc-pages.module.css";
 
 const PATH = "/contact";
-const TITLE = "Contact Jane Wilson Cannabis Dispensary | Jane St North York";
-const DESCRIPTION = "Visit or call Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, North York, ON M3M 1A2. Open 10:00 AM to midnight daily. Adults 19+.";
+const TITLE = "Contact Amesbury Cannabis Dispensary | Jane St North York";
+const DESCRIPTION = "Visit or call Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York, ON M6L 1C3. Open 10:00 AM to midnight daily. Adults 19+.";
 
 export const metadata: Metadata = withSocialImage({
   title: { absolute: TITLE },
@@ -54,8 +54,8 @@ export default function ContactPage() {
         </nav>
         <section className={styles.hero}>
           <div className={styles.heroCard}>
-            <span className={styles.kicker}>Jane and Wilson · 19+</span>
-            <h1>Contact Jane Wilson Cannabis</h1>
+            <span className={styles.kicker}>Lawrence Ave West · 19+</span>
+            <h1>Contact Amesbury Cannabis</h1>
             <p>The counter is at {STORE.address}. Call {STORE.phone} for a product check, or use the visit page for the TTC notes. Adults 19+ with photo ID.</p>
           </div>
           <aside className={styles.sideCard}>

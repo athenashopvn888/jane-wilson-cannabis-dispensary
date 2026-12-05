@@ -4,10 +4,10 @@ import { SHOW_CIGARETTES } from "../lib/siteConfig";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Jane Wilson Cannabis In-Store Items Display",
+  title: "Amesbury Cannabis In-Store Items Display",
   description: SHOW_CIGARETTES
-    ? "Operational in-store cigarette and nicotine vape display for Jane Wilson Cannabis Dispensary."
-    : "Operational in-store nicotine vape display for Jane Wilson Cannabis Dispensary.",
+    ? "Operational in-store cigarette and nicotine vape display for Amesbury Cannabis Dispensary."
+    : "Operational in-store nicotine vape display for Amesbury Cannabis Dispensary.",
   robots: { index: false, follow: false },
 };
 

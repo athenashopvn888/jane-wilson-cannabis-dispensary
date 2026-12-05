@@ -9,9 +9,9 @@ import { STORE } from "../lib/store";
 import styles from "../jwc-pages.module.css";
 
 const URL_ = `${STORE.origin}/resources`;
-const TITLE = "Resources | Jane Wilson Cannabis Dispensary | Jane Street North York";
+const TITLE = "Resources | Amesbury Cannabis Dispensary | Jane Street North York";
 const DESCRIPTION =
-  "Local guides for Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12: flower tiers, indica sativa and hybrid labels, and visiting Jane Street at Wilson. Adults 19+.";
+  "Local guides for Amesbury Cannabis Dispensary at 1575 Lawrence Ave West: flower tiers, indica sativa and hybrid labels, and visiting Jane Street at Wilson. Adults 19+.";
 
 export const metadata: Metadata = withSocialImage({
   title: { absolute: TITLE },
@@ -65,9 +65,9 @@ export default function ResourcesPage() {
         <section className={styles.hero}>
           <div className={styles.heroCard}>
             <span className={styles.kicker}>Jane Street · North York</span>
-            <h1>Jane Street guides from Jane Wilson</h1>
+            <h1>Jane Street guides from Amesbury</h1>
             <p>
-              Short local reading before you visit Unit 12. These articles explain the flower lanes, the indica, sativa, and hybrid labels, and how to reach 2111 Jane Street. They do not claim what is on the shelf today.
+              Short local reading before you visit. These articles explain the flower lanes, the indica, sativa, and hybrid labels, and how to reach 1575 Lawrence Ave West. They do not claim what is on the shelf today.
             </p>
           </div>
           <aside className={styles.sideCard}>

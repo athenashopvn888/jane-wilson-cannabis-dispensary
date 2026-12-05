@@ -12,12 +12,12 @@ export const CATEGORY_LINKS = [
 export type CategorySlug = (typeof CATEGORY_LINKS)[number]["slug"];
 
 export const AREA_LINKS = [
-  { slug: "downsview", path: "/downsview", title: "Downsview", detail: "The Jane and Wilson counter for the Downsview corridor." },
-  { slug: "jane-and-wilson", path: "/jane-and-wilson", title: "Jane and Wilson", detail: "The intersection the shop sits on." },
-  { slug: "oakdale", path: "/oakdale", title: "Oakdale", detail: "Wilson Avenue west of Jane, in the same local area." },
-  { slug: "black-creek", path: "/black-creek", title: "Black Creek", detail: "The creek and ward around Jane and Wilson." },
-  { slug: "brookhaven-amesbury", path: "/brookhaven-amesbury", title: "Brookhaven-Amesbury", detail: "South along Jane Street, toward Lawrence." },
-  { slug: "yorkdale", path: "/yorkdale", title: "Yorkdale", detail: "East along Wilson Avenue from the Jane Street counter." }
+  { slug: "downsview", path: "/downsview", title: "Downsview", detail: "A North York neighbourhood served from Lawrence Ave West." },
+  { slug: "jane-and-wilson", path: "/jane-and-wilson", title: "Jane and Wilson", detail: "North of the shop, at Jane Street and Wilson Avenue." },
+  { slug: "oakdale", path: "/oakdale", title: "Oakdale", detail: "Wilson Avenue west of Jane, north of the shop." },
+  { slug: "black-creek", path: "/black-creek", title: "Black Creek", detail: "The creek and neighbourhoods west of Lawrence Ave West." },
+  { slug: "brookhaven-amesbury", path: "/brookhaven-amesbury", title: "Brookhaven-Amesbury", detail: "The shop is on Lawrence Ave West in this neighbourhood." },
+  { slug: "yorkdale", path: "/yorkdale", title: "Yorkdale", detail: "East of the shop, toward Allen Road." }
 ] as const;
 
 export type AreaSlug = (typeof AREA_LINKS)[number]["slug"];

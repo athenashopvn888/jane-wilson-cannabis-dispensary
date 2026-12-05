@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!g) return {};
   const c = STRAIN_COPY[g.slug];
   return {
-    title: { absolute: `${g.name} Strain Guide | Jane Wilson Cannabis Dispensary` },
-    description: `${firstSentence(c.intro)} Aroma, family tree and what to look for, from Jane Wilson Cannabis Dispensary in North York.`,
+    title: { absolute: `${g.name} Strain Guide | Amesbury Cannabis Dispensary` },
+    description: `${firstSentence(c.intro)} Aroma, family tree and what to look for, from Amesbury Cannabis Dispensary in North York.`,
     alternates: { canonical: `${STORE.origin}/guides/${g.slug}` }
   };
 }

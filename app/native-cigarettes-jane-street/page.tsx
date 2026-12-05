@@ -18,8 +18,8 @@ import BannerSlots from "../components/BannerSlots";
 export const revalidate = 300;
 
 export const metadata: Metadata = withSocialImage({
-  title: "Native Cigarettes on Jane Street | Jane Wilson",
-  description: "Native cigarette listings at Jane Wilson Cannabis Dispensary, 2111 Jane St, Unit 12, North York. Adults 19+. Open 10:00 AM to midnight daily.",
+  title: "Native Cigarettes on Jane Street | Amesbury",
+  description: "Native cigarette listings at Amesbury Cannabis Dispensary, 1575 Lawrence Ave West, North York. Adults 19+. Open 10:00 AM to midnight daily.",
   alternates: { canonical: "/native-cigarettes-jane-street" },
   openGraph: { title: "Native Cigarettes on Jane Street", url: "/native-cigarettes-jane-street" }
 });
@@ -49,7 +49,7 @@ export default async function NativeCigarettesPage() {
       ...collectionSchema({
         path: "/native-cigarettes-jane-street",
         name: "Native cigarettes on Jane Street",
-        description: "Native cigarette listings at Jane Wilson Cannabis Dispensary.",
+        description: "Native cigarette listings at Amesbury Cannabis Dispensary.",
         items: items.map((item) => ({ name: item.name, url: `${STORE.origin}/item/${item.slug}` }))
       })["@graph"],
       {
@@ -91,7 +91,7 @@ export default async function NativeCigarettesPage() {
             <p className="eyebrow">{items.length} LISTINGS</p>
             <h2>Cigarette menu</h2>
           </div>
-          <p>Tobacco products are for adults 19+. Prices below are the posted menu amounts. Confirm the carton at Unit 12.</p>
+          <p>Tobacco products are for adults 19+. Prices below are the posted menu amounts. Confirm the carton at the counter.</p>
         </div>
         <ItemGrid items={items} />
       </section>

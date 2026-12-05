@@ -10,8 +10,8 @@ import { STORE } from "../lib/store";
 import styles from "../jwc-pages.module.css";
 
 const URL_ = `${STORE.origin}/faq`;
-const TITLE = "FAQ | Jane Wilson Cannabis Dispensary | Jane St North York";
-const DESC = "Answers about the Jane Wilson Cannabis Dispensary address, ID, flower weights, delivery and why delivery prices differ from in-store prices.";
+const TITLE = "FAQ | Amesbury Cannabis Dispensary | Jane St North York";
+const DESC = "Answers about the Amesbury Cannabis Dispensary address, ID, flower weights, delivery and why delivery prices differ from in-store prices.";
 
 export const metadata: Metadata = withSocialImage({ title: { absolute: TITLE }, description: DESC, alternates: { canonical: URL_ }, openGraph: { title: TITLE, description: DESC, url: URL_, type: "website" } });
 
@@ -35,7 +35,7 @@ export default function FaqPage() {
           <div className={styles.heroCard}>
             <span className={styles.kicker}>Questions · Adults 19+</span>
             <h1>Frequently Asked Questions</h1>
-            <p>Store and delivery are two separate menus. Here&apos;s how prices, ID, weights and delivery work at Jane Wilson Cannabis Dispensary.</p>
+            <p>Store and delivery are two separate menus. Here&apos;s how prices, ID, weights and delivery work at Amesbury Cannabis Dispensary.</p>
           </div>
           <aside className={styles.sideCard}>
             <strong>Still have a question?</strong>

@@ -298,12 +298,12 @@ export default function IdVerificationChat() {
   const showUploadForm = activeIntent === "NEW_CUSTOMER" && (reviewStatus === "NOT_SUBMITTED" || retryExpanded || uploadState === "preparing" || uploadState === "uploading" || uploadState === "error");
 
   return (
-    <aside className={`sod-web-chat ${open ? "open" : ""}`} aria-label="Jane Wilson Web Chat" id="live-order">
+    <aside className={`sod-web-chat ${open ? "open" : ""}`} aria-label="Amesbury Web Chat" id="live-order">
       <button className="sod-chat-launcher" type="button" onClick={() => setOpen((value) => !value)} aria-expanded={open}>
         {open ? "Close chat" : "LIVE ORDER"}
       </button>
-      {open && <section className="sod-chat-panel" role="dialog" aria-modal="true" aria-label="Jane Wilson Web Chat">
-        <header><div><strong>Jane Wilson Web Chat</strong><small>Start your delivery order with a dispatcher</small></div><button type="button" onClick={() => setOpen(false)} aria-label="Minimize chat">×</button></header>
+      {open && <section className="sod-chat-panel" role="dialog" aria-modal="true" aria-label="Amesbury Web Chat">
+        <header><div><strong>Amesbury Web Chat</strong><small>Start your delivery order with a dispatcher</small></div><button type="button" onClick={() => setOpen(false)} aria-label="Minimize chat">×</button></header>
         {!token ? <form className="sod-chat-start" onSubmit={start}>
           <fieldset className="sod-intent-options"><legend>Tell us about your account</legend>
             <label className={intent === "NEW_CUSTOMER" ? "checked" : ""}><input required type="radio" name="customerIntent" value="NEW_CUSTOMER" checked={intent === "NEW_CUSTOMER"} onChange={() => { setIntent("NEW_CUSTOMER"); setPhoneConfirmationPending(false); }} /><span><strong>I&apos;m new</strong><small>Create my account and place my first order</small></span></label>

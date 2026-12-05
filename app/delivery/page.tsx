@@ -23,8 +23,8 @@ export const revalidate = 300;
 
 const PATH = "/delivery";
 const URL_ = `${STORE.origin}${PATH}`;
-const TITLE = "Weed Delivery Menu in North York | Jane Wilson Cannabis Dispensary Weed Delivery";
-const DESC = "Weed delivery and cannabis delivery menu from Jane Wilson Cannabis Dispensary in North York. Bulk delivery pricing from 7g, separate from in-store prices. Adults 19+, ID checked at the door.";
+const TITLE = "Weed Delivery Menu in North York | Amesbury Cannabis Dispensary Weed Delivery";
+const DESC = "Weed delivery and cannabis delivery menu from Amesbury Cannabis Dispensary in North York. Bulk delivery pricing from 7g, separate from in-store prices. Adults 19+, ID checked at the door.";
 
 export const metadata: Metadata = withSocialImage({
   title: { absolute: TITLE },
@@ -35,10 +35,10 @@ export const metadata: Metadata = withSocialImage({
 
 const FAQS = [
   { q: "Where does delivery start?", a: "Delivery uses bulk pricing, starting at 7 grams, with a minimum order. We confirm the total when you order." },
-  { q: "What are delivery hours?", a: `Delivery runs ${DELIVERY_HOURS_LABEL}. The shop on Jane Street stays open later, ${STORE.hoursLabel}.` },
+  { q: "What are delivery hours?", a: `Delivery runs ${DELIVERY_HOURS_LABEL}. The shop stays open later, ${STORE.hoursLabel}.` },
   { q: "How do I order?", a: "Browse the delivery menu, open LIVE ORDER, and send your choices in Web Chat. The dispatcher confirms stock, address coverage and the total." },
   { q: "Do I need ID?", a: "Yes. You must be 19+, and the driver checks photo ID at the door." },
-  { q: "Does Buy 2g Get 1g FREE apply to delivery?", a: "No. That in-store offer is only for Exotic, Premium, and AAA+ at the Jane Street counter. Delivery orders use delivery prices." },
+  { q: "Does Buy 2g Get 1g FREE apply to delivery?", a: "No. That in-store offer is only for Exotic, Premium, and AAA+ at the counter. Delivery orders use delivery prices." },
   { q: PRICE_RULE_FAQ.q, a: PRICE_RULE_FAQ.a },
   { q: STORE_PRICE_ON_DELIVERY_FAQ.q, a: STORE_PRICE_ON_DELIVERY_FAQ.a }
 ];
@@ -67,7 +67,7 @@ export default async function DeliveryPage() {
       {
         "@type": "Service",
         "@id": `${URL_}#service`,
-        name: "Jane Wilson Cannabis Dispensary Weed Delivery",
+        name: "Amesbury Cannabis Dispensary Weed Delivery",
         serviceType: "Weed delivery",
         url: URL_,
         provider: { "@id": `${STORE.origin}/#store` },
@@ -88,9 +88,9 @@ export default async function DeliveryPage() {
         <nav className={styles.crumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><span>Weed delivery</span></nav>
         <section className={styles.hero}>
           <div className={styles.heroCard}>
-            <span className={styles.kicker}>Jane St · North York · 19+</span>
-            <h1>Weed Delivery from Jane Wilson</h1>
-            <p>Jane Wilson Cannabis Dispensary Weed Delivery serves Jane and Wilson, Downsview and North York. Delivery has its own menu with bulk pricing, starting at 7 grams. Delivery hours are {DELIVERY_HOURS_LABEL}. Browse the menu below, then open LIVE ORDER and send your choices in Web Chat. Adults 19+, photo ID checked at the door.</p>
+            <span className={styles.kicker}>Lawrence Ave West · North York · 19+</span>
+            <h1>Weed Delivery from Amesbury</h1>
+            <p>Amesbury Cannabis Dispensary Weed Delivery serves Jane and Wilson, Downsview and North York. Delivery has its own menu with bulk pricing, starting at 7 grams. Delivery hours are {DELIVERY_HOURS_LABEL}. Browse the menu below, then open LIVE ORDER and send your choices in Web Chat. Adults 19+, photo ID checked at the door.</p>
             <p>Want a small amount, or want it right now? The counter at {STORE.street} is open {STORE.hoursLabel}. In-store Buy 2g Get 1g FREE is only for Exotic, Premium, and AAA+, and it does not apply to delivery prices.</p>
           </div>
           <aside className={styles.sideCard} aria-label="Order through Web Chat">

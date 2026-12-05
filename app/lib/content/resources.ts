@@ -32,18 +32,18 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
   {
     slug: "flower-tiers-on-jane-street",
     title: "How the Jane Street flower tiers fit together",
-    seoTitle: "Flower Tiers on Jane Street | Jane Wilson Cannabis Dispensary",
+    seoTitle: "Flower Tiers on Jane Street | Amesbury Cannabis Dispensary",
     description:
-      "How Jane Wilson Cannabis Dispensary organizes Exotic Weed, Premium Weed, AAA+ Weed, AA Weed, and Budget Weed at 2111 Jane St, Unit 12 in North York. Adults 19+.",
+      "How Amesbury Cannabis Dispensary organizes Exotic Weed, Premium Weed, AAA+ Weed, AA Weed, and Budget Weed at 1575 Lawrence Ave West in North York. Adults 19+.",
     eyebrow: "Jane Street · Flower",
     intro:
-      "Walk into Jane Wilson and you'll see five flower tiers, from Exotic at the top to Budget for everyday. Here's what sets each one apart, so you know where to look before you get to the counter.",
+      "Walk into Amesbury and you'll see five flower tiers, from Exotic at the top to Budget for everyday. Here's what sets each one apart, so you know where to look before you get to the counter.",
     sections: [
       {
         heading: "Start with the lane, then the name",
         paragraphs: [
           [
-            { kind: "text", text: "The counter at 2111 Jane St, Unit 12 uses five flower lanes: " },
+            { kind: "text", text: "The counter at 1575 Lawrence Ave West uses five flower lanes: " },
             ...tierLinks,
             { kind: "text", text: ". Exotic is our top shelf: the loudest aromas, frostiest buds and rarer cultivars. Premium sits right under it. AAA+ is solid, well-grown flower in the middle. AA and Budget are the everyday tiers, and AA is the only one with a true 5g." },
           ],
@@ -60,7 +60,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
           [
             { kind: "text", text: "Use the " },
             { kind: "link", href: "/weed-dispensary-jane-street", label: "Jane Street weed dispensary" },
-            { kind: "text", text: " page for the Unit 12 address, the Wilson Avenue corridor, and the Downsview context. Use the " },
+            { kind: "text", text: " page for the store address, the Lawrence Avenue West corridor, and the Downsview context. Use the " },
             { kind: "link", href: "/guides", label: "cannabis strain guides" },
             { kind: "text", text: " when you want the family tree and the usual aroma of a name before you compare lanes. The guides are education. They are not a stock list." },
           ],
@@ -73,7 +73,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
     faqs: [
       {
         q: "Does a tier page mean those flowers are in the jar today?",
-        a: "No. Tier pages explain the lane and show the menu preview. Confirm the jar at 2111 Jane St, Unit 12.",
+        a: "No. Tier pages explain the lane and show the menu preview. Confirm the jar at 1575 Lawrence Ave West.",
       },
       {
         q: "Where do I compare all five lanes?",
@@ -84,12 +84,12 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
   {
     slug: "indica-sativa-and-hybrid-in-north-york",
     title: "Indica, sativa, and hybrid before a North York visit",
-    seoTitle: "Indica, Sativa and Hybrid Guides | Jane Wilson Cannabis Dispensary",
+    seoTitle: "Indica, Sativa and Hybrid Guides | Amesbury Cannabis Dispensary",
     description:
-      "How to use indica, sativa, and hybrid labels at Jane Wilson Cannabis Dispensary on Jane Street in North York, with links to the strain guides. Adults 19+.",
+      "How to use indica, sativa, and hybrid labels at Amesbury Cannabis Dispensary on Jane Street in North York, with links to the strain guides. Adults 19+.",
     eyebrow: "North York · Strain labels",
     intro:
-      "Indica, sativa and hybrid are handy labels, but they're only the start. At Jane Wilson, look at the strain name first, then the tier, then ask us about the batch.",
+      "Indica, sativa and hybrid are handy labels, but they're only the start. At Amesbury, look at the strain name first, then the tier, then ask us about the batch.",
     sections: [
       {
         heading: "Labels are a starting point",
@@ -110,7 +110,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
             { kind: "link", href: "/guides/gelato", label: "Gelato strain guide" },
             { kind: "text", text: ", or the " },
             { kind: "link", href: "/guides/sour-diesel", label: "Sour Diesel strain guide" },
-            { kind: "text", text: ". Those pages describe commonly reported lineage and aroma. They do not say the name is listed at Unit 12 today." },
+            { kind: "text", text: ". Those pages describe commonly reported lineage and aroma. They do not say the name is listed at the counter today." },
           ],
         ],
       },
@@ -135,7 +135,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
             { kind: "link", href: "/guides", label: "cannabis strain guides" },
             { kind: "text", text: " index. The storefront those guides belong to is the " },
             { kind: "link", href: "/weed-dispensary-jane-street", label: "Jane Street weed dispensary" },
-            { kind: "text", text: " at 2111 Jane St, Unit 12, North York. Adults 19+ only." },
+            { kind: "text", text: " at 1575 Lawrence Ave West, North York. Adults 19+ only." },
           ],
         ],
       },
@@ -146,7 +146,7 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
         a: "No. It is a broad label. The strain name, the grower, and the package tell you more than the label alone.",
       },
       {
-        q: "Where are the Jane Wilson strain guides?",
+        q: "Where are the Amesbury strain guides?",
         a: "On the cannabis strain guides index, grouped into indica, sativa, and hybrid, from the Jane Street store in North York.",
       },
     ],
@@ -154,20 +154,20 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
   {
     slug: "visiting-jane-street-at-wilson",
     title: "Visiting the dispensary at Jane Street and Wilson",
-    seoTitle: "Visiting Jane Street at Wilson | Jane Wilson Cannabis Dispensary",
+    seoTitle: "Visiting Jane Street at Wilson | Amesbury Cannabis Dispensary",
     description:
-      "How to reach Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, near Wilson Avenue in North York. TTC 35 Jane notes, hours, and what to open before you leave. Adults 19+.",
+      "How to reach Amesbury Cannabis Dispensary at 1575 Lawrence Ave West in North York. TTC 52 Lawrence West notes, hours, and what to open before you leave. Adults 19+.",
     eyebrow: "Jane and Wilson · Visit",
     intro:
-      "Jane Wilson Cannabis Dispensary is at Unit 12, 2111 Jane Street, North York, right by Wilson Avenue. Here's what to know before your first visit.",
+      "Amesbury Cannabis Dispensary is at 1575 Lawrence Ave West in Amesbury, North York. Here's what to know before your first visit.",
     sections: [
       {
-        heading: "The stop on Jane Street",
+        heading: "The stop on Lawrence Avenue West",
         paragraphs: [
           [
             { kind: "text", text: "The " },
             { kind: "link", href: "/weed-dispensary-jane-street", label: "Jane Street weed dispensary" },
-            { kind: "text", text: " sits on Jane Street near Wilson Avenue. A TTC stop at Jane and Wilson is about 200 metres away. Driving, use the map pin on the " },
+            { kind: "text", text: " is at 1575 Lawrence Ave West in Amesbury. The 52 Lawrence West bus serves Lawrence Avenue West. Driving, use the map pin on the " },
             { kind: "link", href: "/visit", label: "visit page" },
             { kind: "text", text: ". There's no dedicated lot, so check the posted signs." },
           ],
@@ -208,12 +208,12 @@ export const RESOURCE_ARTICLES: ResourceArticle[] = [
     ],
     faqs: [
       {
-        q: "Which TTC routes stop near the store?",
-        a: "The 35 Jane and 935 Jane Express serve Jane Street, including Wilson Avenue. Confirm live service before you travel.",
+        q: "Which TTC route stops near the store?",
+        a: "The 52 Lawrence West bus runs along Lawrence Avenue West. Confirm live service before you travel.",
       },
       {
-        q: "What are the hours at Unit 12?",
-        a: "Daily 10:00 AM to midnight. The address is 2111 Jane St, Unit 12, North York, ON M3M 1A2.",
+        q: "What are the store hours?",
+        a: "Daily 10:00 AM to midnight. The address is 1575 Lawrence Ave West, North York, ON M6L 1C3.",
       },
     ],
   },

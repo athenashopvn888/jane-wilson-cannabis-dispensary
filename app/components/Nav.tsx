@@ -108,10 +108,10 @@ export default function Nav() {
         <div className="navWrap">
         <Link className="brand" href="/" aria-label={`${STORE.name} home`}>
           <span className="brandMark" aria-hidden="true">
-            <Image src="/images/jane-wilson-jwc-logo.webp" alt="Jane Wilson Cannabis Dispensary logo" width={64} height={64} priority />
+            <Image src="/images/jane-wilson-jwc-logo.webp" alt="Amesbury Cannabis Dispensary logo" width={64} height={64} priority />
           </span>
           <span className="brandWords">
-            <b>JANE WILSON</b>
+            <b>AMESBURY</b>
             <small>CANNABIS DISPENSARY</small>
           </span>
         </Link>
@@ -148,7 +148,7 @@ export default function Nav() {
               <div id={menuId} ref={drawerRef} className="menuDrawer" role="dialog" aria-modal="true" aria-label="Site menu">
                 <div className="menuDrawerHead">
                   <div>
-                    <p className="menuDrawerTitle">Browse Jane Wilson</p>
+                    <p className="menuDrawerTitle">Browse Amesbury</p>
                     <p className="menuDrawerHint">Choose a section below. Tap the X to close.</p>
                   </div>
                 </div>

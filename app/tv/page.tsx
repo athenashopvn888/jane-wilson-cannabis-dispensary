@@ -675,7 +675,7 @@ function AddOnsCard({ items, hiIdx }: { items: Item[]; hiIdx: number }) {
             </div>
           ))}
         </div>
-        <TvReviewQr storeName="Jane Wilson Cannabis" />
+        <TvReviewQr storeName="Amesbury Cannabis" />
       </div>
     </div>
   );

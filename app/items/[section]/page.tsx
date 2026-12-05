@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ section: 
   const { section } = await params;
   const category = categoryBySlug(section);
   if (!category) return {};
-  const title = `${category.title} | Jane Wilson Cannabis Dispensary`;
+  const title = `${category.title} | Amesbury Cannabis Dispensary`;
   const description = `${category.detail} In-store at ${STORE.street}, North York. Adults 19+. Prices come from the current menu.`;
   return withSocialImage({
     title: { absolute: title },
@@ -40,7 +40,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ secti
   if (!category) notFound();
   const menu = await getMenu();
   const products = productsForCategory(menu.items, category.slug);
-  const title = `${category.title} at Jane Wilson`;
+  const title = `${category.title} at Amesbury`;
   const description = `${category.detail} Listed for the counter at ${STORE.street}.`;
   const schema = {
     "@context": "https://schema.org",

@@ -7,7 +7,7 @@ const SOCIAL_IMAGE = {
   url: SOCIAL_IMAGE_URL,
   width: 512,
   height: 512,
-  alt: "Jane Wilson Cannabis Dispensary",
+  alt: "Amesbury Cannabis Dispensary",
   type: "image/png" as const
 };
 
