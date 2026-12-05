@@ -8,7 +8,7 @@ import styles from "./article.module.css";
 
 const TITLE = "How to Tell If Weed Is Old: A No-Nonsense Field Guide for Your Stash";
 const DESCRIPTION =
-  "Jane Wilson likes a clear route from A to B, so here it is: the signs people actually check, and why the date on the package beats any guess.";
+  "Amesbury likes a clear route from A to B, so here it is: the signs people actually check, and why the date on the package beats any guess.";
 const CANONICAL = "https://janewilsoncannabisdispensary.com/resources/how-to-tell-if-weed-is-old";
 const PUBLISHED = "2026-11-14";
 
@@ -36,8 +36,8 @@ const articleSchema = {
   url: CANONICAL,
   datePublished: PUBLISHED,
   dateModified: PUBLISHED,
-  author: { "@type": "Organization", name: "Jane Wilson Cannabis Dispensary" },
-  publisher: { "@type": "Organization", name: "Jane Wilson Cannabis Dispensary" },
+  author: { "@type": "Organization", name: "Amesbury Cannabis Dispensary" },
+  publisher: { "@type": "Organization", name: "Amesbury Cannabis Dispensary" },
 };
 
 export default function HowToTellIfWeedIsOldPage() {
@@ -51,7 +51,7 @@ export default function HowToTellIfWeedIsOldPage() {
         <p>
           You find a jar at the back of the drawer. No idea when you bought it. You crack the lid, take a sniff, and
           get... not much. So now you&apos;re googling <strong>how to tell if weed is old</strong>, half-hoping the
-          internet will tell you it&apos;s fine. Jane Wilson likes a clear route from A to B, so here it is: the signs
+          internet will tell you it&apos;s fine. Amesbury likes a clear route from A to B, so here it is: the signs
           people actually check, what the label can and can&apos;t tell you, and why the date on the package beats any
           guess. Observation words only. Adults 19+ only.
         </p>
@@ -205,8 +205,8 @@ export default function HowToTellIfWeedIsOldPage() {
 
         <h2>Know how to tell if weed is old? Come check a label with us</h2>
         <p>
-          Now you know how to tell if weed is old, so come practise on a fresh label. Jane Wilson Cannabis Dispensary
-          is at 2111 Jane St in North York, near Jane St &amp; Wilson Ave, about 200 m from the stop at Jane &amp;
+          Now you know how to tell if weed is old, so come practise on a fresh label. Amesbury Cannabis Dispensary
+          is at 1575 Lawrence Ave West in North York, near Jane St &amp; Wilson Ave, about 200 m from the stop at Jane &amp;
           Wilson. Ask to see the packaging date on anything you&apos;re curious about and we&apos;ll walk through it
           with you. Plan your trip on our <Link href="/visit">visit page</Link>. Adults 19+ only. Bring
           government-issued photo ID.

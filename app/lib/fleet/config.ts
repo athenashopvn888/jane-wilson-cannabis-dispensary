@@ -6,7 +6,7 @@ import { GOOGLE_BUSINESS_PROFILE_URL } from "../store.ts";
  * and leave the rest of app/lib/fleet and app/components/fleet as-is.
  */
 export const FLEET_STORE_CODE = "JWC01";
-export const FLEET_STORE_NAME = "Jane Wilson Cannabis Dispensary";
+export const FLEET_STORE_NAME = "Amesbury Cannabis Dispensary";
 export const FLEET_AREA = "North York";
 export const FLEET_DOMAIN = "janewilsoncannabisdispensary.com";
 export const FLEET_DOMAINS = ["janewilsoncannabisdispensary.com", "www.janewilsoncannabisdispensary.com"] as const;
@@ -71,23 +71,23 @@ export function articleBodyUrl(slug: string, storeCode = FLEET_STORE_CODE): stri
 }
 
 export const CODED_NAP: Nap = {
-  name: "Jane Wilson Cannabis Dispensary",
-  street: "2111 Jane St, Unit 12",
+  name: "Amesbury Cannabis Dispensary",
+  street: "1575 Lawrence Ave West",
   city: "North York",
   province: "ON",
-  postalCode: "M3M 1A2",
-  cityLine: "North York, ON M3M 1A2",
+  postalCode: "M6L 1C3",
+  cityLine: "North York, ON M6L 1C3",
   area: "North York",
-  intersection: "Jane Street at Wilson Avenue",
-  areaLine: "Jane Street at Wilson Avenue, North York",
+  intersection: "Lawrence Avenue West, Amesbury",
+  areaLine: "Lawrence Avenue West, Amesbury, North York",
   phoneDisplay: "437-465-7700",
   phoneTel: "+14374657700",
   hours: "10:00 AM – 12:00 AM (midnight) daily",
   mapsSearchUrl: GOOGLE_BUSINESS_PROFILE_URL,
   mapsEmbedUrl: GOOGLE_BUSINESS_PROFILE_URL,
-  lat: "43.7190908",
-  lng: "-79.5080771",
-  schemaName: "Jane Wilson Cannabis Dispensary Weed Delivery",
+  lat: "43.7057987",
+  lng: "-79.4885361",
+  schemaName: "Amesbury Cannabis Dispensary",
   website: "https://janewilsoncannabisdispensary.com",
 };
 
@@ -104,7 +104,7 @@ export const CODED_BANNERS: ResolvedBanner[] = [
     codedImage: "/images/jane-wilson-home-top-weed-tier.webp?v=20261026",
     imageWidth: 1600,
     imageHeight: 900,
-    alt: "Top weed tier: Exotic, Premium and AAA+ weed at Jane Wilson Cannabis Dispensary, Jane Street, North York",
+    alt: "Top weed tier: Exotic, Premium and AAA+ weed at Amesbury Cannabis Dispensary, Jane Street, North York",
     title: "Shop Exotic, Premium and AAA+ weed on Jane Street",
     textBar: "Top weed tier: Exotic, Premium and AAA+",
     caption: "Exotic, Premium and AAA+ flower, in 3g, 6g and 14g.",
@@ -121,10 +121,10 @@ export const CODED_BANNERS: ResolvedBanner[] = [
     codedImage: "/images/jane-wilson-home-vapes.webp",
     imageWidth: 1600,
     imageHeight: 900,
-    alt: "Nicotine vapes and THC vapes at Jane Wilson Cannabis Dispensary, Jane Street, North York",
+    alt: "Nicotine vapes and THC vapes at Amesbury Cannabis Dispensary, Jane Street, North York",
     title: "Shop vapes on Jane Street",
     textBar: "Vapes: nicotine and THC",
-    caption: "Nicotine vape disposables and THC vapes at the Jane Street counter.",
+    caption: "Nicotine vape disposables and THC vapes at the counter.",
   },
   {
     id: "cigarettes",
@@ -138,7 +138,7 @@ export const CODED_BANNERS: ResolvedBanner[] = [
     codedImage: "/images/jane-wilson-home-cigarettes-2-packs.webp",
     imageWidth: 1600,
     imageHeight: 900,
-    alt: "Cigarettes mix and match, 2 packs for $5 or $25 a carton, at Jane Wilson Cannabis Dispensary, North York",
+    alt: "Cigarettes mix and match, 2 packs for $5 or $25 a carton, at Amesbury Cannabis Dispensary, North York",
     title: "Cigarettes on Jane Street",
     textBar: "Cigarettes: 2 packs $5 or $25 a carton",
     caption: "Mix and match: 2 packs for $5 or $25 a carton.",
@@ -155,7 +155,7 @@ export const CODED_BANNERS: ResolvedBanner[] = [
     codedImage: "/images/jane-wilson-home-bb-marlboro-belmont.webp",
     imageWidth: 1448,
     imageHeight: 1086,
-    alt: "BB Full, BB Light, Belmont and Marlboro cigarettes at Jane Wilson Cannabis Dispensary, North York",
+    alt: "BB Full, BB Light, Belmont and Marlboro cigarettes at Amesbury Cannabis Dispensary, North York",
     title: "BB, Marlboro and Belmont cigarettes on Jane Street",
     textBar: "BB Full, BB Light and Belmont. Marlboro & Belmont $10",
     caption: "BB Full, BB Light and Belmont, plus Marlboro and Belmont at $10.",
@@ -164,13 +164,13 @@ export const CODED_BANNERS: ResolvedBanner[] = [
 
 export const CODED_PAGES: Record<string, ResolvedPage> = {
   Home: {
-    description: "Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12 serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers and nicotine vapes for adults 19+.",
-    metaTitle: "Jane Wilson Cannabis Dispensary Weed Delivery | Jane St North York",
-    metaDescription: "Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12 serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers and nicotine vapes for adults 19+.",
+    description: "Amesbury Cannabis Dispensary at 1575 Lawrence Ave West serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers and nicotine vapes for adults 19+.",
+    metaTitle: "Amesbury Cannabis Dispensary Weed Delivery | Jane St North York",
+    metaDescription: "Amesbury Cannabis Dispensary at 1575 Lawrence Ave West serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers and nicotine vapes for adults 19+.",
   },
   Contact: {
-    description: "Visit Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, North York, ON M3M 1A2. Open 10:00 AM to midnight daily.",
-    metaTitle: "Visit Jane Wilson Cannabis Dispensary | 2111 Jane St, North York",
-    metaDescription: "Visit Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, North York, ON M3M 1A2. Open 10:00 AM to midnight daily.",
+    description: "Visit Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York, ON M6L 1C3. Open 10:00 AM to midnight daily.",
+    metaTitle: "Visit Amesbury Cannabis Dispensary | 1575 Lawrence Ave West, North York",
+    metaDescription: "Visit Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York, ON M6L 1C3. Open 10:00 AM to midnight daily.",
   },
 };

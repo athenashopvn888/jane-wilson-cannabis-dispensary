@@ -43,7 +43,7 @@ export default function DeliveryCatalog({ products }: { products: DeliveryProduc
           <article className="card" key={p.publicProductId}>
             <button type="button" className="dl-img" onClick={() => setSelected(p)} aria-label={`View details for ${p.name}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              {p.images?.[0] ? <img src={p.images[0]} alt={`${p.name} cannabis delivery in North York`} title={p.name} width={400} height={300} loading="lazy" decoding="async" /> : <span>Jane Wilson Cannabis</span>}
+              {p.images?.[0] ? <img src={p.images[0]} alt={`${p.name} cannabis delivery in North York`} title={p.name} width={400} height={300} loading="lazy" decoding="async" /> : <span>Amesbury Cannabis</span>}
             </button>
             <div className="dl-badges"><span>{p.tier}</span>{p.category && <span>{p.category}</span>}</div>
             <h3><button type="button" className="dl-name" onClick={() => setSelected(p)}>{p.name}</button></h3>

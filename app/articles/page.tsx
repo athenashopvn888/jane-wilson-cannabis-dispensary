@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Articles",
-  description: "Guides and articles from Jane Wilson Cannabis Dispensary.",
+  description: "Guides and articles from Amesbury Cannabis Dispensary.",
   alternates: { canonical: `${FLEET_ORIGIN}${FLEET_ARTICLES_PATH}` },
 };
 

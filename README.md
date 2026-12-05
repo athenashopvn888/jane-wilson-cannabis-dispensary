@@ -1,10 +1,10 @@
-# Jane Wilson Cannabis Dispensary
+# Amesbury Cannabis Dispensary
 
-Jane Street storefront site for Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, North York. Hours are 10:00 AM – 12:00 AM (midnight) daily. Adults 19+.
+Jane Street storefront site for Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York. Hours are 10:00 AM – 12:00 AM (midnight) daily. Adults 19+.
 
 ## Temporary menu
 
-The flower tiers, native cigarettes, and nicotine vapes render a temporary on-hand menu so the storefront is usable before the Jane Wilson feed is connected.
+The flower tiers, native cigarettes, and nicotine vapes render a temporary on-hand menu so the storefront is usable before the Amesbury feed is connected.
 
 - `TEMP_STOCK_SOURCE=JFC01` (see `docs/JWC01_SCOREBOARD.md`, `app/lib/inventory.ts`, and `.env.example`)
 - Mirrored snapshot: `app/lib/flowers.json` and `app/lib/items.json`

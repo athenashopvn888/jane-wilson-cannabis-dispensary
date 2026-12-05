@@ -1,6 +1,6 @@
 /**
  * Refresh menu JSON before `next build`.
- * MENU_FEED_URL fetches the Jane Wilson live feed (store JWC01) and writes
+ * MENU_FEED_URL fetches the Amesbury live feed (store JWC01) and writes
  * only when every flower tier is still present. Otherwise the mirrored JSON stays.
  * APPS_SCRIPT_URL remains the temporary mirror refresh.
  * TEMP_STOCK_SOURCE=JFC01
@@ -48,7 +48,7 @@ if (MENU_FEED_URL) {
     wrote = true;
     console.log(`[prebuild] JWC01 flowers ${data.flowers.length}, items ${data.items.length}`);
   } catch (error) {
-    console.warn(`[prebuild] Jane Wilson live menu not written (${error.message}).`);
+    console.warn(`[prebuild] Amesbury live menu not written (${error.message}).`);
   }
 }
 

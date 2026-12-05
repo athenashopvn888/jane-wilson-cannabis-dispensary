@@ -17,9 +17,9 @@ import styles from "../jwc-pages.module.css";
 export const revalidate = 300;
 
 const URL_ = `${STORE.origin}/menu`;
-const TITLE = "Menu | Jane Wilson Cannabis Dispensary | Jane Street North York";
+const TITLE = "Menu | Amesbury Cannabis Dispensary | Jane Street North York";
 const DESCRIPTION =
-  "In-store menu preview for Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, North York. Flower tiers and nicotine vapes. Adults 19+. Confirm availability at the counter.";
+  "In-store menu preview for Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York. Flower tiers and nicotine vapes. Adults 19+. Confirm availability at the counter.";
 
 export const metadata: Metadata = withSocialImage({
   title: { absolute: TITLE },
@@ -79,9 +79,9 @@ export default async function MenuPage() {
         <section className={styles.hero}>
           <div className={styles.heroCard}>
             <span className={styles.kicker}>In store · Jane Street</span>
-            <h1>Menu at Jane Wilson Cannabis Dispensary</h1>
+            <h1>Menu at Amesbury Cannabis Dispensary</h1>
             <p>
-              Flower lanes and nicotine vapes for the Unit 12 counter at {STORE.street}. This page is a preview. Confirm the jar, the device, and the price at the counter. Adults 19+ with photo ID.
+              Flower lanes and nicotine vapes for the counter at {STORE.street}. This page is a preview. Confirm the jar, the device, and the price at the counter. Adults 19+ with photo ID.
             </p>
           </div>
           <aside className={styles.sideCard}>
@@ -106,7 +106,7 @@ export default async function MenuPage() {
               <FlowerGrid flowers={flowers} />
             ) : (
               <p className={styles.prose}>
-                Nothing is listed in {tier.name} right now. Confirm that lane at the Jane Wilson counter, or open the <Link href={`/${tier.slug}`}>{tier.name} page</Link>.
+                Nothing is listed in {tier.name} right now. Confirm that lane at the Amesbury counter, or open the <Link href={`/${tier.slug}`}>{tier.name} page</Link>.
               </p>
             )}
           </section>

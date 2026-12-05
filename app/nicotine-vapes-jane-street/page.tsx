@@ -15,8 +15,8 @@ import BannerSlots from "../components/BannerSlots";
 export const revalidate = 300;
 
 export const metadata: Metadata = withSocialImage({
-  title: "Nicotine Vapes on Jane Street | Jane Wilson",
-  description: "Nicotine vape listings at Jane Wilson Cannabis Dispensary, 2111 Jane St, Unit 12, North York. Adults 19+. Nicotine is addictive. Open 10:00 AM to midnight daily.",
+  title: "Nicotine Vapes on Jane Street | Amesbury",
+  description: "Nicotine vape listings at Amesbury Cannabis Dispensary, 1575 Lawrence Ave West, North York. Adults 19+. Nicotine is addictive. Open 10:00 AM to midnight daily.",
   alternates: { canonical: "/nicotine-vapes-jane-street" },
   openGraph: { title: "Nicotine Vapes on Jane Street", url: "/nicotine-vapes-jane-street" }
 });
@@ -49,7 +49,7 @@ export default async function NicotineVapesPage() {
       ...collectionSchema({
         path: "/nicotine-vapes-jane-street",
         name: "Nicotine vapes on Jane Street",
-        description: "Nicotine vape listings at Jane Wilson Cannabis Dispensary.",
+        description: "Nicotine vape listings at Amesbury Cannabis Dispensary.",
         items: items.map((item) => ({ name: item.name, url: `${STORE.origin}/item/${item.slug}` }))
       })["@graph"],
       {
@@ -84,7 +84,7 @@ export default async function NicotineVapesPage() {
           <p className="hoursNotice">{STORE.hoursLabel}</p>
           <p><a href={`tel:${STORE.phoneHref}`}>{STORE.phone}</a></p>
           <p>{STORE.street}</p>
-          <Link href="/visit">Unit 12 arrival guide →</Link>
+          <Link href="/visit">Arrival guide →</Link>
         </aside>
       </section>
 

@@ -25,8 +25,8 @@ function walk(dir) {
 test("exact approved NAP, hours, and canonical domain are centralized", () => {
   const store = read("app/lib/store.ts");
   assert.match(store, /code: "JWC01"/);
-  assert.match(store, /Jane Wilson Cannabis Dispensary/);
-  assert.match(store, /2111 Jane St, Unit 12, North York, ON M3M 1A2/);
+  assert.match(store, /Amesbury Cannabis Dispensary/);
+  assert.match(store, /1575 Lawrence Ave West, North York, ON M6L 1C3/);
   assert.match(store, /437-465-7700/);
   assert.match(store, /\+14374657700/);
   assert.match(store, /janewilsoncannabisdispensary\.com/);
@@ -130,7 +130,7 @@ test("fleet pages ship visit, Jane Street, cigarettes, vapes, and tier schema", 
   assert.match(home, /BannerCreative/);
   assert.match(home, /CigsDealCreative/);
   assert.match(visit, /FAQPage/);
-  assert.match(visit, /35 Jane/);
+  assert.match(visit, /52 Lawrence West/);
   assert.match(visit, /openingHoursSpecification|storeSchema/);
   assert.match(corridor, /Jane Street/);
   assert.match(read("app/lib/collectionSchema.ts"), /CollectionPage/);
@@ -204,7 +204,7 @@ test("premium marketing layout replaces the blank visit artwork", () => {
   const css = read("app/globals.css");
   assert.match(home, /homeHeroArt/);
   assert.match(home, /brandStatement/);
-  assert.match(home, /Jane Wilson Cannabis Dispensary<\/span>Your weed dispensary at Jane and Wilson/);
+  assert.match(home, /Amesbury Cannabis Dispensary<\/span>Your weed dispensary on Lawrence Ave West/);
   assert.match(visit, /visitVisual/);
   assert.match(visit, /side-window-combined\.png/);
   assert.doesNotMatch(visit, /door-upper|door-lower|visitDoor/);
@@ -333,7 +333,7 @@ test("TV board shows the Google review QR and TV2 does not", () => {
   assert.match(read("app/lib/store.ts"), /GOOGLE_REVIEW_URL = "https:\/\/g\.page\/r\/Ce0u9eTmYclKEAI\/review"/);
   const sources = walk("app").filter((file) => file.endsWith(".ts") || file.endsWith(".tsx")).map((file) => read(file));
   assert.equal(sources.filter((source) => source.includes(reviewUrl)).length, 1);
-  assert.match(tv, /<TvReviewQr storeName="Jane Wilson Cannabis" \/>/);
+  assert.match(tv, /<TvReviewQr storeName="Amesbury Cannabis" \/>/);
   assert.match(qr, /SCAN FOR REVIEW/);
   assert.match(qr, /store-review-qr\.png/);
   assert.match(qr, /data-review-url=\{GOOGLE_REVIEW_URL\}/);

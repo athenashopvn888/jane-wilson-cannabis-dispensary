@@ -1,5 +1,5 @@
 /**
- * Temporary Jane Wilson menu.
+ * Temporary Amesbury menu.
  * TEMP_STOCK_SOURCE=JFC01
  *
  * Live refresh: APPS_SCRIPT_URL?store=JFC01 (Apps Script getAdcInventory / doGet).

@@ -31,9 +31,9 @@ export async function generateMetadata({ params }: { params: Promise<{ tier: str
   if (!tier) return {};
   return withSocialImage({
     title: `${tier.name} on Jane Street | North York`,
-    description: `${tier.summary} Compare 3g, ${isFreeGramTier(tier.key) ? "6g" : "5g"}, 14g, and 28g listings at Jane Wilson Cannabis Dispensary near Jane Street and Wilson Avenue in North York.`,
+    description: `${tier.summary} Compare 3g, ${isFreeGramTier(tier.key) ? "6g" : "5g"}, 14g, and 28g listings at Amesbury Cannabis Dispensary near Jane Street and Wilson Avenue in North York.`,
     alternates: { canonical: `/${tier.slug}` },
-    openGraph: { title: `${tier.name} | Jane Wilson Cannabis`, url: `/${tier.slug}` }
+    openGraph: { title: `${tier.name} | Amesbury Cannabis`, url: `/${tier.slug}` }
   });
 }
 
@@ -58,10 +58,10 @@ export default async function TierPage({ params }: { params: Promise<{ tier: str
     },
     {
       question: `Where can I confirm today’s ${tier.name} selection?`,
-      answer: `Call Jane Wilson Cannabis Dispensary at ${STORE.phone} or visit ${STORE.street}. Hours are ${STORE.hoursLabel}.`
+      answer: `Call Amesbury Cannabis Dispensary at ${STORE.phone} or visit ${STORE.street}. Hours are ${STORE.hoursLabel}.`
     },
     {
-      question: "Is this the final Jane Wilson menu?",
+      question: "Is this the final Amesbury menu?",
       answer: "The menu changes through the day. Call or drop in to check a strain before you make the trip."
     }
   ];
@@ -109,12 +109,12 @@ export default async function TierPage({ params }: { params: Promise<{ tier: str
           <FreeGramTierHeader tier={tier.key} prices3g={flowers.flatMap((f) => (f.price3g && f.price3g.regular > 0 ? [f.price3g.regular] : []))} prices6g={flowers.flatMap((f) => (f.price5g && f.price5g.regular > 0 ? [f.price5g.regular] : []))} show6g />
           <div className="tierHeroActions">
             <a href="#listings">View listings</a>
-            <Link href="/visit">Visit Unit 12</Link>
+            <Link href="/visit">Visit the store</Link>
           </div>
         </div>
         <div className="tierHeroArt">
           <div className="tierHalo" />
-          <Image src={art} width={1200} height={1200} priority sizes="(max-width: 760px) 90vw, 42vw" alt={`${tier.name} Jane Wilson green and purple collection artwork`} />
+          <Image src={art} width={1200} height={1200} priority sizes="(max-width: 760px) 90vw, 42vw" alt={`${tier.name} Amesbury green and purple collection artwork`} />
         </div>
       </section>
 
@@ -153,7 +153,7 @@ export default async function TierPage({ params }: { params: Promise<{ tier: str
         </div>
         <div className="tierLinks">
           <Link href="/weed-dispensary-jane-street">Jane Street Weed Dispensary</Link>
-          <Link href="/visit">Visit Jane Wilson</Link>
+          <Link href="/visit">Visit Amesbury</Link>
           {SHOW_CIGARETTES ? <Link href="/native-cigarettes-jane-street">Native cigarettes</Link> : null}
           <Link href="/nicotine-vapes-jane-street">Nicotine vapes</Link>
           <Link className="backLink" href="/#weed-tiers">← Home</Link>

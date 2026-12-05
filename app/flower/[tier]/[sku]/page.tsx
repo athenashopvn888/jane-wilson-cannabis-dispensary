@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ tier: str
   if (!tier || !flower) return {};
   return {
     title: `${flower.name} | ${tier.name}`,
-    description: `${flower.name} in ${tier.name} at Jane Wilson Cannabis Dispensary. Weights: 3g, ${isFreeGramTier(flower.tier) ? "6g" : "5g"}, 14g, and 28g.`,
+    description: `${flower.name} in ${tier.name} at Amesbury Cannabis Dispensary. Weights: 3g, ${isFreeGramTier(flower.tier) ? "6g" : "5g"}, 14g, and 28g.`,
     alternates: { canonical: `/flower/${tier.slug}/${flower.sku}` }
   };
 }
@@ -108,7 +108,7 @@ export default async function FlowerPage({ params }: { params: Promise<{ tier: s
             <div className="heroActions">
               <Link href={`/${tier.slug}`}>{unavailable ? `See ${tier.name}` : `Back to ${tier.name}`}</Link>
               <Link className="ghost" href="/menu">Menu</Link>
-              <Link className="ghost" href="/visit">Visit Unit 12</Link>
+              <Link className="ghost" href="/visit">Visit the store</Link>
             </div>
             <p className="truthNote">Hours: {STORE.hoursLabel}. {STORE.street}. {STORE.phone}.</p>
           </div>

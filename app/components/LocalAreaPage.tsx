@@ -13,7 +13,7 @@ import styles from "../jwc-pages.module.css";
 export function areaMetadata(slug: string): Metadata {
   const area = localAreaBySlug(slug);
   if (!area) return {};
-  const title = `${area.title} | Jane Wilson Cannabis Dispensary`;
+  const title = `${area.title} | Amesbury Cannabis Dispensary`;
   return withSocialImage({
     title: { absolute: title },
     description: area.description,
@@ -78,7 +78,7 @@ export default function LocalAreaPage({ slug }: { slug: string }) {
             <span>{STORE.hoursLabel}</span>
             <a className={styles.callBtn} href={`tel:${STORE.phoneHref}`}>Call {STORE.phone}</a>
             <a className={styles.ghostBtn} href={STORE.maps}>Directions</a>
-            <Link className={styles.ghostBtn} href="/visit">Visit Unit 12</Link>
+            <Link className={styles.ghostBtn} href="/visit">Visit the store</Link>
           </aside>
         </section>
         {area.sections.map((section) => (

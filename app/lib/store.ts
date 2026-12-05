@@ -1,16 +1,16 @@
-/** Jane Wilson Google Business Profile. The only directions / map URL on the site. */
+/** Google Business Profile. The only directions / map URL on the site. */
 export const GOOGLE_BUSINESS_PROFILE_URL = "https://maps.app.goo.gl/xcYB9eL7g9SF8UtMA";
 
-/** Jane Wilson Google review form. The only leave-a-review URL on the site. */
+/** Google review form. The only leave-a-review URL on the site. */
 export const GOOGLE_REVIEW_URL = "https://g.page/r/Ce0u9eTmYclKEAI/review";
 
 export const STORE = {
   code: "JWC01",
-  name: "Jane Wilson Cannabis Dispensary",
-  shortName: "Jane Wilson Cannabis",
-  address: "2111 Jane St, Unit 12, North York, ON M3M 1A2",
-  street: "2111 Jane St, Unit 12",
-  locality: "North York, ON M3M 1A2",
+  name: "Amesbury Cannabis Dispensary",
+  shortName: "Amesbury Cannabis",
+  address: "1575 Lawrence Ave West, North York, ON M6L 1C3",
+  street: "1575 Lawrence Ave West",
+  locality: "North York, ON M6L 1C3",
   /** Public Master Lines number (see lib/phoneLines.ts). The only phone shown on the site. */
   masterLine: "+1 437-465-7700",
   phone: "437-465-7700",
@@ -21,10 +21,10 @@ export const STORE = {
   preview: "https://jane-wilson-cannabis-dispensary.vercel.app",
   /** Google Business Profile. Every directions and map link uses this one URL. */
   maps: GOOGLE_BUSINESS_PROFILE_URL,
-  /** Google Maps place pin for 2111 Jane St #12 (the maps link above). */
-  latitude: 43.7190908,
-  longitude: -79.5080771,
-  corridor: "Jane Street at Wilson Avenue",
+  /** Google Maps place pin for 1575 Lawrence Ave West (the maps link above). */
+  latitude: 43.7057987,
+  longitude: -79.4885361,
+  corridor: "Lawrence Avenue West, Amesbury",
   neighbourhoods: ["Jane and Wilson", "Downsview", "North York"],
   hoursLabel: "10:00 AM – 12:00 AM (midnight) daily",
   hoursOpens: "10:00",
@@ -88,7 +88,7 @@ export const TIERS = [
     key: "BUDGET",
     name: "Budget Weed",
     tone: "#43cc5c",
-    summary: "The easy everyday tier at Jane and Wilson.",
+    summary: "The easy everyday tier.",
     guide: "Budget Weed is our everyday tier, in 3g, 5g, 14g and 28g."
   }
 ] as const;
@@ -96,9 +96,9 @@ export const TIERS = [
 export type TierSlug = (typeof TIERS)[number]["slug"];
 
 export const LOCAL_ROUTES = [
-  { href: "/visit", label: "Visit Jane Wilson", detail: "Directions, TTC and daily hours" },
-  { href: "/weed-dispensary-jane-street", label: "Jane Street Weed Dispensary", detail: "All about our shop at Jane and Wilson" },
-  { href: "/native-cigarettes-jane-street", label: "Native Cigarettes", detail: "Cigarette listings for the Jane Street counter. Adults 19+." },
+  { href: "/visit", label: "Visit Amesbury", detail: "Directions, TTC and daily hours" },
+  { href: "/weed-dispensary-jane-street", label: "Jane Street Weed Dispensary", detail: "Neighbourhood notes for the Jane Street corridor" },
+  { href: "/native-cigarettes-jane-street", label: "Native Cigarettes", detail: "Cigarette listings for the counter. Adults 19+." },
   { href: "/nicotine-vapes-jane-street", label: "Nicotine Vapes", detail: "Nicotine vape listings, kept separate from flower. Adults 19+." },
   { href: "/menu", label: "Menu", detail: "In-store flower and nicotine vape preview. Confirm at the counter." },
   { href: "/resources", label: "Resources", detail: "Guides to our flower tiers, strain types and visiting the shop" },
@@ -117,8 +117,8 @@ export function storeSchema() {
   return {
     "@type": "CannabisStore",
     "@id": `${STORE.origin}/#store`,
-    name: "Jane Wilson Cannabis Dispensary Weed Delivery",
-    alternateName: STORE.name,
+    name: STORE.name,
+    alternateName: STORE.shortName,
     url: STORE.origin,
     telephone: STORE.phoneHref,
     openingHoursSpecification: {
@@ -129,10 +129,10 @@ export function storeSchema() {
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: "2111 Jane St, Unit 12",
+      streetAddress: STORE.street,
       addressLocality: "North York",
       addressRegion: "ON",
-      postalCode: "M3M 1A2",
+      postalCode: "M6L 1C3",
       addressCountry: "CA"
     },
     hasMap: STORE.maps,

@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: STORE.name,
     short_name: STORE.shortName,
-    description: "Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12, North York.",
+    description: "Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York.",
     start_url: "/",
     display: "standalone",
     background_color: "#f6efe4",

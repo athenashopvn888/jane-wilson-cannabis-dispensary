@@ -8,14 +8,14 @@ import { STORE, TIERS, storeSchema } from "../lib/store";
 import styles from "../jwc-pages.module.css";
 
 const URL_ = `${STORE.origin}/dispensary-near-me`;
-const TITLE = "Dispensary Near Me on Jane Street | North York | Jane Wilson Cannabis";
+const TITLE = "Dispensary Near Me on Jane Street | North York | Amesbury Cannabis";
 const DESCRIPTION =
-  "Jane Wilson Cannabis Dispensary is the Unit 12 counter at 2111 Jane St, North York, near Wilson Avenue and Downsview. Daily 10:00 AM to midnight. Adults 19+.";
+  "Amesbury Cannabis Dispensary is at 1575 Lawrence Ave West, North York, near Jane Street, Wilson Avenue and Downsview. Daily 10:00 AM to midnight. Adults 19+.";
 
 const FAQS = [
   {
     q: "Where is the dispensary near Jane and Wilson?",
-    a: "Jane Wilson Cannabis Dispensary is at 2111 Jane St, Unit 12, North York, ON M3M 1A2, on Jane Street near Wilson Avenue.",
+    a: "Amesbury Cannabis Dispensary is at 1575 Lawrence Ave West, North York, ON M6L 1C3, on Lawrence Avenue West in Amesbury.",
   },
   {
     q: "Which neighbourhoods is this page for?",
@@ -23,7 +23,7 @@ const FAQS = [
   },
   {
     q: "How do I get there on the TTC?",
-    a: "The 35 Jane and 935 Jane Express serve Jane Street, including stops at Wilson Avenue. Check live TTC service before you leave.",
+    a: "The 52 Lawrence West bus runs along Lawrence Avenue West. Check live TTC service before you leave.",
   },
   {
     q: "What are the hours?",
@@ -84,7 +84,7 @@ export default function DispensaryNearMePage() {
             <span className={styles.kicker}>Jane Street · North York · Adults 19+</span>
             <h1>Dispensary near me on Jane Street in North York</h1>
             <p>
-              If you are searching for a dispensary near Jane Street, Wilson Avenue, Downsview, or this part of North York, Jane Wilson Cannabis Dispensary is the Unit 12 counter at {STORE.street}.
+              If you are searching for a dispensary near Jane Street, Wilson Avenue, Downsview, or this part of North York, Amesbury Cannabis Dispensary is at {STORE.street}.
             </p>
             <p>{STORE.locality}. Hours: {STORE.hoursLabel}.</p>
           </div>
@@ -99,7 +99,7 @@ export default function DispensaryNearMePage() {
         <section className={styles.section}>
           <h2>Close to home on Jane Street</h2>
           <p className={styles.prose}>
-            If you&apos;re near Jane and Wilson, we&apos;re the closest stop: <Link href="/weed-dispensary-jane-street">Unit 12 at 2111 Jane St</Link>, with a TTC stop about 200 metres away. Our <Link href="/hours">store hours</Link> are 10 AM to midnight every day.
+            If you&apos;re near Jane and Wilson, the shop is at <Link href="/weed-dispensary-jane-street">1575 Lawrence Ave West</Link>. The 52 Lawrence West bus serves Lawrence Avenue West. Our <Link href="/hours">store hours</Link> are 10 AM to midnight every day.
           </p>
           <p className={styles.prose}>
             Before you come by, look through the <Link href="/menu">in-store menu</Link> or read our <Link href="/guides">cannabis strain guides</Link>. Our <Link href="/resources">Jane Street resources</Link> cover the flower tiers and what to expect when you visit.

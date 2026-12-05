@@ -38,8 +38,8 @@ const articleSchema = {
   url: CANONICAL,
   datePublished: PUBLISHED,
   dateModified: PUBLISHED,
-  author: { "@type": "Organization", name: "Jane Wilson Cannabis Dispensary" },
-  publisher: { "@type": "Organization", name: "Jane Wilson Cannabis Dispensary" },
+  author: { "@type": "Organization", name: "Amesbury Cannabis Dispensary" },
+  publisher: { "@type": "Organization", name: "Amesbury Cannabis Dispensary" },
 };
 
 export default function PreGroundCannabisVsWholeFlowerPage() {
@@ -210,12 +210,12 @@ export default function PreGroundCannabisVsWholeFlowerPage() {
           after, and the 30 g cap applies to that weight.
         </p>
 
-        <h2>Jane Wilson, on Jane Street at Wilson</h2>
+        <h2>Amesbury, on Lawrence Ave West</h2>
         <p>
-          You&apos;ll find Jane Wilson Cannabis Dispensary at 2111 Jane St, North York, close to the corner of Jane and
+          You&apos;ll find Amesbury Cannabis Dispensary at 1575 Lawrence Ave West, North York, close to the corner of Jane and
           Wilson. The Jane &amp; Wilson transit stop is about 200 m from the door. Staff at the counter can put a
           pre-ground package and a whole-bud package side by side so you can compare the labels. For the map pin and
-          arrival notes, see <Link href="/visit">Visit Jane Wilson</Link>. Adults 19+ only; bring government photo ID.
+          arrival notes, see <Link href="/visit">Visit Amesbury</Link>. Adults 19+ only; bring government photo ID.
         </p>
         <div
           dangerouslySetInnerHTML={{

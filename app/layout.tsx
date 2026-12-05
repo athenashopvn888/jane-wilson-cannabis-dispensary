@@ -26,10 +26,10 @@ const displayFont = DM_Serif_Display({
 
 const metadata: Metadata = withSocialImage({
   metadataBase: new URL(STORE.origin),
-  title: { default: "Jane Wilson Cannabis Dispensary Weed Delivery | Jane St North York", template: "%s | Jane Wilson Cannabis" },
+  title: { default: "Amesbury Cannabis Dispensary Weed Delivery | Jane St North York", template: "%s | Amesbury Cannabis" },
   description: SHOW_CIGARETTES
-    ? "Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12 serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers, native cigarettes, and nicotine vapes for adults 19+."
-    : "Jane Wilson Cannabis Dispensary at 2111 Jane St, Unit 12 serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers and nicotine vapes for adults 19+.",
+    ? "Amesbury Cannabis Dispensary at 1575 Lawrence Ave West serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers, native cigarettes, and nicotine vapes for adults 19+."
+    : "Amesbury Cannabis Dispensary at 1575 Lawrence Ave West serves the Jane–Wilson and Downsview corridor. Open 10:00 AM to midnight daily. Flower tiers and nicotine vapes for adults 19+.",
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [
@@ -43,8 +43,8 @@ const metadata: Metadata = withSocialImage({
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Jane Wilson Cannabis Dispensary",
-    description: "Five clearly labelled weed tiers at 2111 Jane St, Unit 12, North York.",
+    title: "Amesbury Cannabis Dispensary",
+    description: "Five clearly labelled weed tiers at 1575 Lawrence Ave West, North York.",
     url: STORE.origin,
     siteName: STORE.name,
     locale: "en_CA",
